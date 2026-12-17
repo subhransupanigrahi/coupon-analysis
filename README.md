@@ -1,41 +1,15 @@
-# Used-Car Price Analysis — Capstone Practice
+# Coupon Analysis & Machine Learning Portfolio
 
-This repository contains a complete practice project for the Emeritus/PCC ML capstone assignment **What Drives the Price of a Car?**.
+This repository includes practical machine-learning coursework and exploratory analysis projects.
 
-## Project objective
+## Required Assignment 5.1 — Will the Customer Accept the Coupon?
 
-Analyze used-car listings to understand which vehicle characteristics are associated with price and build regression models that can support used-car dealership inventory and pricing decisions.
+The assignment-specific project is available here:
 
-## Dataset
+**[Open Assignment 5.1 project](assignment5_1_coupon_acceptance/README.md)**
 
-This practice project uses a synthetic used-car dataset created for educational purposes. It contains 100,250 generated listings with vehicle, condition, mileage, engine, drivetrain, location, and pricing attributes. The synthetic data should not be interpreted as real-market evidence.
+It includes the notebook, project instructions, requirements, Bar coupon analysis, an independent Coffee House investigation, visualizations, and statistical association checks. Add the official course `coupons.csv` to `assignment5_1_coupon_acceptance/data/` before running the notebook.
 
-## Analysis
+## Used-Car Price Analysis — Capstone Practice
 
-The notebook follows a CRISP-DM-style workflow:
-
-- Business understanding
-- Data understanding and cleaning
-- Exploratory data analysis
-- Feature engineering
-- Linear Regression
-- Ridge Regression
-- Lasso Regression
-- 5-fold cross-validation
-- GridSearchCV hyperparameter tuning
-- RMSE, MAE, and R² evaluation
-- Coefficient interpretation
-- Business findings and recommendations
-
-## Files
-
-- `UsedCarPriceAnalysis.ipynb` — complete analysis notebook
-- `data/synthetic_used_cars.csv` — synthetic dataset used by the notebook
-
-## Business focus
-
-The final analysis translates model results into practical recommendations for used-car inventory acquisition, valuation, and pricing.
-
-## Note
-
-For formal course submission, replace the synthetic dataset with the official course dataset if the program requires the supplied dataset.
+The existing used-car price analysis files are retained in the repository as a separate practice project. That analysis uses synthetic data and is not the dataset or submission for Assignment 5.1.
